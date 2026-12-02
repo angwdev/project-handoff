@@ -29,6 +29,7 @@ RULES = [
      r"one `.ai/HANDOFF.md`\n   \(teinvitoa\)\.",
      "Cover one generated\n   project with QUESTIONS.md and a big stream, one legacy root HANDOFF.md, one "
      "`.ai/HANDOFF.md`."),
+    (r"\d+\. Public repo: .*\n(?:   .*\n)*", ""),  # maintainer-only publishing step (local path, identity)
 ]
 PRIVATE = re.compile(r"Angelo|\bSDC\b|sdcsecurity|teinvitoa|digitalissues|animationmagazine|\bMMCP\b|"
                      r"agent-records|joypad|/home/angelo|Documents/(Work|ANGW)|sdc-astro|BizHawk|melonDS")
