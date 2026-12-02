@@ -32,7 +32,7 @@ continues exactly where the last one stopped.
 - **Guards.** `HANDOFF.md` is generated; `render` and `check` refuse to overwrite hand edits. Stream status is
   validated.
 
-Python 3.9+ standard library only. Linux and macOS (uses `fcntl`).
+Python 3.10+ standard library only. Linux and macOS (uses `fcntl`).
 
 ## Install
 
